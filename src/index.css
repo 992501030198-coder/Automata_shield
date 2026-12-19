@@ -1,0 +1,124 @@
+
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    /* Neon Hacker Theme */
+    --color-bg-primary: #0b0b0b;
+    --color-card: #171717;
+    --color-card-border: #333333;
+    --color-accent: #39ff14;
+    --color-accent-secondary: #00ff9c;
+    --color-danger: #ff3b3b;
+    --color-warning: #fbbf24;
+    --color-text-primary: #e5e5e5;
+    --color-text-muted: #a3a3a3;
+  }
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-bg-primary);
+  color: var(--color-text-primary);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+code, pre, .font-mono {
+  font-family: 'Fira Code', monospace;
+}
+
+/* Neon Green Glow */
+@keyframes pulseGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 12px rgba(57, 255, 20, 0.25),
+      inset 0 0 10px rgba(57, 255, 20, 0.08);
+  }
+
+  50% {
+    box-shadow:
+      0 0 25px rgba(57, 255, 20, 0.55),
+      inset 0 0 15px rgba(57, 255, 20, 0.15);
+  }
+}
+
+/* Red Alert Glow */
+@keyframes dangerPulseGlow {
+  0%, 100% {
+    box-shadow:
+      0 0 15px rgba(239, 68, 68, 0.4),
+      inset 0 0 10px rgba(239, 68, 68, 0.15);
+  }
+
+  50% {
+    box-shadow:
+      0 0 30px rgba(239, 68, 68, 0.8),
+      inset 0 0 20px rgba(239, 68, 68, 0.3);
+  }
+}
+
+.glow-active {
+  animation: pulseGlow 2s infinite ease-in-out;
+}
+
+.glow-danger {
+  animation: dangerPulseGlow 1.2s infinite ease-in-out;
+}
+
+/* Subtle Neon Text */
+.neon-text {
+  color: #39ff14;
+  text-shadow: 0 0 8px rgba(57, 255, 20, 0.45);
+}
+
+/* Neon Border */
+.neon-border {
+  border: 1px solid rgba(57, 255, 20, 0.35);
+  box-shadow: 0 0 8px rgba(57, 255, 20, 0.08);
+}
+
+/* Neon Hover Effect */
+.neon-hover {
+  transition: all 0.25s ease;
+}
+
+.neon-hover:hover {
+  border-color: rgba(57, 255, 20, 0.6);
+  box-shadow: 0 0 15px rgba(57, 255, 20, 0.15);
+}
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0b0b;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 4px;
+  border: 1px solid #0b0b0b;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #39ff14;
+}
+
+/* Selection */
+::selection {
+  background: rgba(57, 255, 20, 0.25);
+  color: #39ff14;
+}
+
+/* Smooth UI transitions */
+button, a, input, select, textarea {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
