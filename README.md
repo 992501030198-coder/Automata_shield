@@ -1,6 +1,4 @@
 # AutomataShield: Finite Automata Brute-Force Attack Detection (Web & Cloud Edition)
-
-> **Theory of Computation (TOC) Project**  
 > Conversion of `AutomataShield.cpp` into a modern, real-time cybersecurity web application integrated with **Supabase PostgreSQL**.
 
 ---
